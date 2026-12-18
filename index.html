@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRAYNOVA SCHOOL</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080f20;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #26324a;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e5c77b;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 70px;
+    background: linear-gradient(140deg, #101e3a, #080f20);
+}
+
+.badge {
+    color: #e5c77b;
+    border: 1px solid #b99a55;
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 43px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+h1 span {
+    color: #e5c77b;
+}
+
+.hero p {
+    color: #bdc6d8;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 14px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.primary {
+    background: #d9b96c;
+    color: #101827;
+}
+
+.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #64748b;
+}
+
+.section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #aebbd0;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #111d32;
+    padding: 25px;
+    border: 1px solid #293954;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.card h3 {
+    color: #e5c77b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bdc6d8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #293954;
+    color: #aebbd0;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BRAYNOVA <span>SCHOOL</span></div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="accueil">
+
+    <div class="badge">LA NOUVELLE GÉNÉRATION ÉDUCATIVE</div>
+
+    <h1>
+        L'éducation entre<br>
+        dans une nouvelle <span>ère.</span>
+    </h1>
+
+    <p>
+        Une plateforme intelligente qui connecte les écoles,
+        les promoteurs, les enseignants, les élèves,
+        les parents et les services administratifs.
+    </p>
+
+    <div class="buttons">
+        <button class="primary" onclick="alert('Espace de connexion bientôt disponible')">
+            Se connecter
+        </button>
+
+        <button class="secondary" onclick="alert('Inscription bientôt disponible')">
+            Créer un compte
+        </button>
+    </div>
+
+</section>
+
+<section class="section" id="services">
+
+    <h2>Un établissement, une plateforme.</h2>
+
+    <p class="description">
+        Tous les services scolaires réunis dans un seul espace.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏫 Promoteur</h3>
+            <p>Suivi des effectifs, des finances,
+            des enseignants et de l'évolution de l'école.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Direction</h3>
+            <p>Gestion pédagogique, discipline,
+            absences et organisation scolaire.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍🏫 Enseignants</h3>
+            <p>Horaires, présences, notes
+            et progression des élèves.</p>
+        </div>
+
+        <div class="card">
+            <h3>💳 Comptabilité</h3>
+            <p>Inscriptions, frais scolaires,
+            paiements et tickets QR Code.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Élèves</h3>
+            <p>Résultats, horaires,
+            annonces et progression scolaire.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍👩‍👧 Parents</h3>
+            <p>Suivi des enfants, présences,
+            paiements et communications.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="contact">
+    <h2>BRAYNOVA SCHOOL</h2>
+    <p class="description">
+        La technologie au service de l'éducation.
+    </p>
+</section>
+
+<footer>
+    © 2026 BRAYNOVA SCHOOL - Tous droits réservés.
+</footer>
+
+</body>
+  </html>
