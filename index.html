@@ -470,6 +470,40 @@ footer {
   La technologie au service de l'éducation.<br>
   Une innovation BRAYNOVA.
 </footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {
+  getAuth,
+  createUserWithEmailAndPassword,
+  signInWithEmailAndPassword,
+  sendPasswordResetEmail,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  setDoc,
+  getDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCQ_jT3Ii4AJhhpB3r-oqcQspixwaC4JjM",
+  authDomain: "braynova-school-70017.firebaseapp.com",
+  projectId: "braynova-school-70017",
+  storageBucket: "braynova-school-70017.firebasestorage.app",
+  messagingSenderId: "629480126486",
+  appId: "1:629480126486:web:4212f684e4a849a1be5d37"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+console.log("BRAYNOVA SCHOOL connecté à Firebase !");
+</script>
 
 </body>
 </html>
