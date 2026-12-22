@@ -6,125 +6,234 @@
 <title>BRAYNOVA SCHOOL</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-
-body{
-font-family:Arial,sans-serif;
-background:#071426;
-color:white;
+:root {
+  --purple:#7650e8;
+  --purple-dark:#5634c4;
+  --light:#f5f2ff;
+  --white:#ffffff;
+  --text:#25213b;
+  --muted:#858198;
 }
 
-header{
-padding:22px;
-background:#0d2039;
-display:flex;
-justify-content:space-between;
-align-items:center;
-border-bottom:2px solid #d4af37;
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
 }
 
-.logo{
-font-size:21px;
-font-weight:bold;
-color:#e8c75a;
+body {
+  font-family:Arial,sans-serif;
+  background:#f7f6fc;
+  color:var(--text);
 }
 
-select,button,input{
-padding:12px;
-border-radius:8px;
-border:1px solid #ccc;
-font-size:15px;
+header {
+  background:white;
+  padding:17px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 3px 15px #00000008;
+  position:sticky;
+  top:0;
+  z-index:10;
 }
 
-.hero{
-text-align:center;
-padding:55px 20px;
+.logo {
+  font-size:21px;
+  font-weight:bold;
+  color:var(--purple);
 }
 
-.hero h1{
-font-size:34px;
-color:#e8c75a;
-margin-bottom:15px;
+.logo span {
+  color:#29243d;
 }
 
-.hero p{
-color:#c5d1df;
-line-height:1.6;
+header select {
+  padding:10px;
+  border:1px solid #eee;
+  border-radius:10px;
 }
 
-.container{
-max-width:850px;
-margin:auto;
-padding:20px;
+.container {
+  max-width:1150px;
+  margin:auto;
+  padding:25px 18px;
 }
 
-.card{
-background:#10243d;
-padding:22px;
-border-radius:14px;
-margin-bottom:20px;
-border:1px solid #29415e;
+.hero {
+  background:linear-gradient(120deg,#7048e8,#a17af8);
+  border-radius:22px;
+  padding:35px 25px;
+  color:white;
+  margin-bottom:25px;
+  position:relative;
+  overflow:hidden;
 }
 
-.card h2{
-color:#e8c75a;
-margin-bottom:18px;
+.hero h1 {
+  font-size:30px;
+  margin-bottom:12px;
 }
 
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
-gap:12px;
+.hero p {
+  line-height:1.6;
+  max-width:550px;
+  color:#f1eaff;
 }
 
-.role{
-background:#183653;
-color:white;
-border:1px solid #42617d;
-padding:20px 8px;
-cursor:pointer;
+.hero button {
+  margin-top:20px;
+  background:white;
+  color:var(--purple-dark);
+  border:0;
+  padding:13px 20px;
+  border-radius:12px;
+  font-weight:bold;
+  cursor:pointer;
 }
 
-.role:hover{
-background:#b28a27;
+.section-title {
+  font-size:21px;
+  margin:25px 0 17px;
 }
 
-form label{
-display:block;
-margin:13px 0 6px;
-color:#dce5ee;
+.stats {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
 }
 
-form input,form select{
-width:100%;
-background:white;
-color:#172337;
+.stat {
+  background:white;
+  padding:20px;
+  border-radius:17px;
+  box-shadow:0 4px 18px #24105c08;
 }
 
-.primary{
-background:#d4af37;
-color:#071426;
-border:none;
-font-weight:bold;
-width:100%;
-margin-top:18px;
-cursor:pointer;
+.stat .icon {
+  font-size:25px;
 }
 
-.secondary{
-background:#183653;
-color:white;
-border:1px solid #d4af37;
-cursor:pointer;
+.stat h3 {
+  font-size:23px;
+  margin:12px 0 5px;
+  color:var(--purple);
 }
 
-.hidden{display:none}
+.stat p {
+  color:var(--muted);
+  font-size:13px;
+}
 
-footer{
-text-align:center;
-padding:25px;
-color:#9aabba;
-margin-top:30px;
+.card {
+  background:white;
+  padding:23px;
+  border-radius:18px;
+  margin-bottom:20px;
+  box-shadow:0 4px 18px #24105c08;
+}
+
+.card h2 {
+  font-size:19px;
+  margin-bottom:18px;
+}
+
+.roles {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(135px,1fr));
+  gap:13px;
+}
+
+.role {
+  background:#f6f2ff;
+  border:1px solid #e9e0ff;
+  padding:20px 10px;
+  border-radius:15px;
+  text-align:center;
+  cursor:pointer;
+  color:#46347c;
+  font-size:14px;
+  font-weight:bold;
+  transition:.2s;
+}
+
+.role:hover {
+  background:var(--purple);
+  color:white;
+  transform:translateY(-3px);
+}
+
+.role .icon {
+  display:block;
+  font-size:27px;
+  margin-bottom:10px;
+}
+
+form label {
+  display:block;
+  margin:14px 0 7px;
+  font-size:14px;
+  font-weight:bold;
+}
+
+form input,form select {
+  width:100%;
+  padding:13px;
+  border:1px solid #e4e1ee;
+  border-radius:10px;
+  background:#fff;
+  font-size:15px;
+}
+
+.primary {
+  width:100%;
+  padding:14px;
+  margin-top:20px;
+  background:linear-gradient(120deg,#7650e8,#a17af8);
+  color:white;
+  border:0;
+  border-radius:11px;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.secondary {
+  background:#eee8ff;
+  color:#6844d5;
+  border:0;
+  padding:12px;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:12px;
+}
+
+.hidden {
+  display:none;
+}
+
+.notice {
+  background:#f4efff;
+  color:#5634a5;
+  padding:13px;
+  border-radius:10px;
+  line-height:1.5;
+  font-size:13px;
+  margin-top:15px;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  color:#9691a8;
+  font-size:13px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {font-size:25px;}
+  .container {padding:18px 13px;}
+  .card {padding:18px;}
 }
 </style>
 </head>
@@ -132,214 +241,297 @@ margin-top:30px;
 <body>
 
 <header>
-<div class="logo">✦ BRAYNOVA SCHOOL</div>
+  <div class="logo">✦ BRAYNOVA <span>SCHOOL</span></div>
 
-<select id="language" onchange="changeLanguage()">
-<option value="fr">Français</option>
-<option value="en">English</option>
-<option value="sw">Kiswahili</option>
-<option value="tsh">Tshiluba</option>
-<option value="kg">Kikongo</option>
-</select>
+  <select id="language">
+    <option>Français</option>
+    <option>English</option>
+    <option>Kiswahili</option>
+    <option>Tshiluba</option>
+    <option>Kikongo</option>
+  </select>
 </header>
 
-<section class="hero">
-<h1>BRAYNOVA SCHOOL</h1>
+<main class="container">
 
-<p id="welcome">
-La technologie au service de l'éducation.
-</p>
+  <section class="hero">
+    <h1>Bienvenue sur BRAYNOVA SCHOOL</h1>
+    <p>
+      La technologie au service de l'éducation.
+      Une plateforme intelligente pour les écoles,
+      les élèves, les parents et les enseignants.
+    </p>
+    <button onclick="showSection('userForm')">
+      Créer mon compte →
+    </button>
+  </section>
 
-<p style="margin-top:15px">
-Une plateforme intelligente pour les établissements scolaires.
-</p>
-</section>
+  <h2 class="section-title">Vue générale</h2>
 
-<div class="container">
+  <section class="stats">
+    <div class="stat">
+      <div class="icon">🏫</div>
+      <h3>Multi-écoles</h3>
+      <p>Établissements scolaires</p>
+    </div>
 
-<div class="card">
-<h2 id="choose">Choisissez votre espace</h2>
+    <div class="stat">
+      <div class="icon">🎓</div>
+      <h3>Élèves</h3>
+      <p>Suivi scolaire</p>
+    </div>
 
-<div class="grid">
-<button class="role" onclick="showForm('school')">🏫<br>École</button>
-<button class="role" onclick="showForm('promoter')">👔<br>Promoteur</button>
-<button class="role" onclick="showForm('director')">🎓<br>Directeur</button>
-<button class="role" onclick="showForm('prefect')">📚<br>Préfet</button>
-<button class="role" onclick="showForm('teacher')">👨‍🏫<br>Enseignant</button>
-<button class="role" onclick="showForm('accountant')">💰<br>Comptable</button>
-<button class="role" onclick="showForm('parent')">👨‍👩‍👧<br>Parent</button>
-<button class="role" onclick="showForm('student')">🎒<br>Élève</button>
-<button class="role" onclick="showForm('security')">🛡️<br>Sécurité</button>
-</div>
-</div>
+    <div class="stat">
+      <div class="icon">👨‍🏫</div>
+      <h3>Enseignants</h3>
+      <p>Gestion pédagogique</p>
+    </div>
 
-<div class="card hidden" id="schoolForm">
-<h2>🏫 Inscription d'un établissement</h2>
+    <div class="stat">
+      <div class="icon">💳</div>
+      <h3>Paiements</h3>
+      <p>Gestion financière</p>
+    </div>
+  </section>
 
-<form onsubmit="registerSchool(event)">
+  <h2 class="section-title">Choisissez votre espace</h2>
 
-<label>Nom officiel de l'école</label>
-<input id="schoolName" required placeholder="Ex : BRAYNOVA SCHOOL">
+  <section class="card">
+    <div class="roles">
 
-<label>Logo de l'établissement</label>
-<input type="file" accept="image/*" id="schoolLogo">
+      <button class="role" onclick="showSchool()">
+        <span class="icon">🏫</span>École
+      </button>
 
-<label>Province</label>
-<input required placeholder="Province">
+      <button class="role" onclick="showUser('Promoteur')">
+        <span class="icon">👔</span>Promoteur
+      </button>
 
-<label>Ville</label>
-<input required placeholder="Ville">
+      <button class="role" onclick="showUser('Directeur')">
+        <span class="icon">🎓</span>Directeur
+      </button>
 
-<label>Commune</label>
-<input placeholder="Commune">
+      <button class="role" onclick="showUser('Préfet')">
+        <span class="icon">📚</span>Préfet
+      </button>
 
-<label>Quartier</label>
-<input placeholder="Quartier">
+      <button class="role" onclick="showUser('Enseignant')">
+        <span class="icon">👨‍🏫</span>Enseignant
+      </button>
 
-<label>Avenue</label>
-<input placeholder="Avenue">
+      <button class="role" onclick="showUser('Comptable')">
+        <span class="icon">💰</span>Comptable
+      </button>
 
-<label>Téléphone</label>
-<input type="tel" required placeholder="+243">
+      <button class="role" onclick="showUser('Parent')">
+        <span class="icon">👨‍👩‍👧</span>Parent
+      </button>
 
-<label>Email</label>
-<input type="email" placeholder="ecole@email.com">
+      <button class="role" onclick="showUser('Élève')">
+        <span class="icon">🎒</span>Élève
+      </button>
 
-<label>RCCM</label>
-<input placeholder="Numéro RCCM">
+      <button class="role" onclick="showUser('Agent de sécurité')">
+        <span class="icon">🛡️</span>Sécurité
+      </button>
 
-<label>Numéro d'impôt</label>
-<input placeholder="Numéro d'impôt">
+    </div>
+  </section>
 
-<label>Nom du promoteur</label>
-<input required placeholder="Nom complet">
+  <!-- INSCRIPTION ECOLE -->
 
-<label>Téléphone du promoteur</label>
-<input required type="tel" placeholder="+243">
+  <section class="card hidden" id="schoolForm">
+    <h2>🏫 Inscription d'un établissement</h2>
 
-<label>Devise de l'école</label>
-<select>
-<option>Franc congolais (CDF)</option>
-<option>Dollar américain (USD)</option>
-</select>
+    <form onsubmit="demoSchool(event)">
 
-<label>Niveaux d'enseignement</label>
-<select multiple>
-<option>Maternelle</option>
-<option>Primaire</option>
-<option>Secondaire</option>
-</select>
+      <label>Nom officiel de l'école</label>
+      <input required placeholder="Nom de l'établissement">
 
-<button class="primary">CRÉER MON ÉTABLISSEMENT</button>
-</form>
-</div>
+      <label>Province</label>
+      <input required placeholder="Province">
 
-<div class="card hidden" id="userForm">
-<h2>👤 Création de compte personnel</h2>
+      <label>Ville</label>
+      <input required placeholder="Ville">
 
-<form onsubmit="registerUser(event)">
+      <label>Commune</label>
+      <input placeholder="Commune">
 
-<label>Votre fonction</label>
-<select id="userRole">
-<option>Promoteur</option>
-<option>Préfet</option>
-<option>Directeur</option>
-<option>Enseignant</option>
-<option>Comptable</option>
-<option>Parent</option>
-<option>Élève</option>
-<option>Agent de sécurité</option>
-</select>
+      <label>Téléphone</label>
+      <input required type="tel" placeholder="+243">
 
-<label>Code de votre établissement</label>
-<input required placeholder="Code de l'école">
+      <label>Email de l'école</label>
+      <input type="email" placeholder="ecole@email.com">
 
-<label>Nom</label>
-<input required placeholder="Nom">
+      <label>Nom complet du promoteur</label>
+      <input required placeholder="Nom du promoteur">
 
-<label>Postnom</label>
-<input required placeholder="Postnom">
+      <label>Devise de l'école</label>
+      <select>
+        <option>CDF</option>
+        <option>USD</option>
+      </select>
 
-<label>Prénom</label>
-<input required placeholder="Prénom">
+      <label>Niveaux d'enseignement</label>
+      <select multiple>
+        <option>Maternelle</option>
+        <option>Primaire</option>
+        <option>Secondaire</option>
+      </select>
 
-<label>Téléphone</label>
-<input type="tel" placeholder="+243">
+      <button class="primary">Créer mon établissement</button>
+    </form>
+  </section>
 
-<label>Adresse email</label>
-<input type="email" required placeholder="Email">
+  <!-- INSCRIPTION UTILISATEUR -->
 
-<label>Mot de passe</label>
-<input type="password" required placeholder="Mot de passe">
+  <section class="card hidden" id="userForm">
+    <h2>👤 Création de compte personnel</h2>
 
-<button class="primary">CRÉER MON COMPTE</button>
-</form>
-</div>
+    <form onsubmit="demoUser(event)">
 
-<div class="card hidden" id="message">
-<h2>BRAYNOVA SCHOOL</h2>
-<p id="result"></p>
-<button class="secondary" onclick="location.reload()">Retour</button>
-</div>
+      <label>Votre fonction</label>
+      <select id="userRole">
+        <option>Élève</option>
+        <option>Parent</option>
+        <option>Enseignant</option>
+        <option>Préfet</option>
+        <option>Directeur</option>
+        <option>Promoteur</option>
+        <option>Comptable</option>
+        <option>Agent de sécurité</option>
+      </select>
 
-</div>
+      <label>Code unique de l'école</label>
+      <input required placeholder="Code fourni par l'école">
+
+      <label>Nom</label>
+      <input required placeholder="Votre nom">
+
+      <label>Postnom</label>
+      <input required placeholder="Votre postnom">
+
+      <label>Prénom</label>
+      <input required placeholder="Votre prénom">
+
+      <label>Téléphone</label>
+      <input type="tel" placeholder="+243">
+
+      <label>Adresse email</label>
+      <input type="email" required placeholder="Votre email">
+
+      <label>Mot de passe</label>
+      <input type="password" required minlength="12"
+      placeholder="Au moins 12 caractères">
+
+      <div id="parentFields" class="hidden">
+
+        <label>Nom complet de votre enfant</label>
+        <input id="childName" placeholder="Nom de l'élève">
+
+        <label>Identifiant scolaire de l'enfant</label>
+        <input id="childId" placeholder="Identifiant de l'élève">
+
+      </div>
+
+      <div id="studentFields" class="hidden">
+
+        <label>Nom complet du parent</label>
+        <input placeholder="Nom du parent">
+
+        <label>Téléphone du parent</label>
+        <input type="tel" placeholder="+243">
+
+      </div>
+
+      <button class="primary">Créer mon compte</button>
+
+      <div class="notice">
+        Les comptes élèves et parents seront associés à leur école
+        après vérification de leur identité et du code scolaire.
+        Les fonctions administratives nécessiteront une autorisation.
+      </div>
+
+    </form>
+  </section>
+
+  <section class="card hidden" id="message">
+    <h2>BRAYNOVA SCHOOL</h2>
+    <p id="result"></p>
+    <button class="secondary" onclick="location.reload()">
+      Retour à l'accueil
+    </button>
+  </section>
+
+</main>
 
 <footer>
-© 2026 BRAYNOVA SCHOOL<br>
-La technologie au service de l'éducation.<br>
-Une innovation BRAYNOVA.
+  © 2026 BRAYNOVA SCHOOL<br>
+  La technologie au service de l'éducation.<br>
+  Une innovation BRAYNOVA.
 </footer>
 
 <script>
 
-function showForm(type){
-
-document.getElementById('schoolForm').classList.add('hidden');
-document.getElementById('userForm').classList.add('hidden');
-document.getElementById('message').classList.add('hidden');
-
-if(type==='school'){
-document.getElementById('schoolForm').classList.remove('hidden');
-}else{
-document.getElementById('userForm').classList.remove('hidden');
-}
+function hideForms() {
+  document.getElementById("schoolForm").classList.add("hidden");
+  document.getElementById("userForm").classList.add("hidden");
+  document.getElementById("message").classList.add("hidden");
 }
 
-function registerSchool(e){
-e.preventDefault();
-
-document.getElementById('schoolForm').classList.add('hidden');
-document.getElementById('message').classList.remove('hidden');
-
-document.getElementById('result').innerText=
-"Formulaire de démonstration rempli. La validation et l'enregistrement définitif nécessitent la connexion à notre serveur.";
+function showSection(id) {
+  hideForms();
+  document.getElementById(id).classList.remove("hidden");
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
 }
 
-function registerUser(e){
-e.preventDefault();
-
-document.getElementById('userForm').classList.add('hidden');
-document.getElementById('message').classList.remove('hidden');
-
-document.getElementById('result').innerText=
-"Demande de création de compte préparée. L'affiliation à l'école devra être validée par son administration.";
+function showSchool() {
+  showSection("schoolForm");
 }
 
-function changeLanguage(){
+function showUser(role) {
+  showSection("userForm");
 
-let lang=document.getElementById('language').value;
+  document.getElementById("userRole").value = role;
 
-let translations={
-fr:["La technologie au service de l'éducation.","Choisissez votre espace"],
-en:["Technology serving education.","Choose your space"],
-sw:["Teknolojia kwa ajili ya elimu.","Chagua nafasi yako"],
-tsh:["Tekinoloji bua mudimu wa dilongesha.","Sungula paaba penu"],
-kg:["Tekinologia mu sadisa dilongi.","Solula kisika kieno"]
-};
+  document.getElementById("parentFields").classList.toggle(
+    "hidden", role !== "Parent"
+  );
 
-document.getElementById('welcome').innerText=translations[lang][0];
-document.getElementById('choose').innerText=translations[lang][1];
+  document.getElementById("studentFields").classList.toggle(
+    "hidden", role !== "Élève"
+  );
+}
 
+document.getElementById("userRole").addEventListener("change", function() {
+  document.getElementById("parentFields").classList.toggle(
+    "hidden", this.value !== "Parent"
+  );
+
+  document.getElementById("studentFields").classList.toggle(
+    "hidden", this.value !== "Élève"
+  );
+});
+
+function showMessage(message) {
+  hideForms();
+  document.getElementById("message").classList.remove("hidden");
+  document.getElementById("result").textContent = message;
+  document.getElementById("message").scrollIntoView({behavior:"smooth"});
+}
+
+function demoSchool(e) {
+  e.preventDefault();
+  showMessage(
+    "Formulaire de démonstration. La création réelle de l'établissement nécessite une connexion sécurisée au serveur."
+  );
+}
+
+function demoUser(e) {
+  e.preventDefault();
+  showMessage(
+    "Formulaire de démonstration. Aucun compte réel n'a encore été créé. La connexion à Firebase sera réalisée dans la prochaine étape."
+  );
 }
 
 </script>
