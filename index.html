@@ -503,6 +503,56 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 
+// AFFICHAGE DES FORMULAIRES
+
+function showSection(id) {
+  document.getElementById("schoolForm").classList.add("hidden");
+  document.getElementById("userForm").classList.add("hidden");
+  document.getElementById("message").classList.add("hidden");
+
+  document.getElementById(id).classList.remove("hidden");
+
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+function showSchool() {
+  showSection("schoolForm");
+}
+
+function showUser(role) {
+  showSection("userForm");
+
+  if (role) {
+    document.getElementById("userRole").value = role;
+  }
+}
+
+// AFFICHAGE DES MESSAGES
+
+function showMessage(message) {
+  document.getElementById("result").textContent = message;
+  showSection("message");
+}
+
+// FORMULAIRES DE DEMONSTRATION
+
+function demoUser(event) {
+  event.preventDefault();
+  showMessage("Le formulaire fonctionne. La création réelle du compte sera activée après configuration de la sécurité Firebase.");
+}
+
+function demoSchool(event) {
+  event.preventDefault();
+  showMessage("Le formulaire de l'établissement fonctionne. L'inscription réelle sera activée après configuration de Firebase.");
+}
+window.showSection = showSection;
+window.showSchool = showSchool;
+window.showUser = showUser;
+window.demoUser = demoUser;
+window.demoSchool = demoSchool;
 console.log("BRAYNOVA SCHOOL connecté à Firebase !");
 </script>
 
