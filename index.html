@@ -388,7 +388,7 @@ footer {
   <section class="card hidden" id="userForm">
     <h2>👤 Création de compte personnel</h2>
 
-    <form onsubmit="demoUser(event)">
+    <form id="userRegistrationForm">
 
       <label>Votre fonction</label>
       <select id="userRole">
@@ -403,7 +403,7 @@ footer {
       </select>
 
       <label>Code unique de l'école</label>
-      <input required placeholder="Code fourni par l'école">
+      <input id="schoolCode" required placeholder="Code fourni par l'école">
 
       <label>Nom</label>
       <input required placeholder="Votre nom">
